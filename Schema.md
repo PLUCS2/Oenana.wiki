@@ -47,19 +47,6 @@ PROJECTS
 
 
 TASKS 
-| column name    | data type  | details                       |
-|----------------|------------|-------------------------------|
-| id             | integer    | not null, primary key, unique |
-| project_id     | integer    | not null, foreign key, index  |
-| user_id        | integer    | not null, index, foreign key  |
-| title          | string     | not null                      |
-| description    | text       | not null                      |
-| duedate        | date       | not null                      |
-| priority_level | string     | not null, inclusive           |
-| progress       | string     | not null, inclusive           |
-| timestamps     | timestamps | not null                      |
-
-
 | column name    	| data type  	| details                       	|
 |----------------	|------------	|-------------------------------	|
 | id             	| integer    	| not null, primary key, unique 	|
@@ -67,7 +54,7 @@ TASKS
 | user_id        	| integer    	| not null, index, foreign key  	|
 | title          	| string     	| not null                      	|
 | description    	| text       	| not null                      	|
-| duedate        	| date       	| not null                      	|
+| due_date       	| date       	| not null                      	|
 | priority_level 	| string     	| not null, inclusive           	|
 | progress       	| string     	| not null, inclusive           	|
 | timestamps     	| timestamps 	| not null                      	|
