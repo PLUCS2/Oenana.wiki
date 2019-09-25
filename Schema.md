@@ -1,4 +1,5 @@
 USERS
+
 | column name     | data type  | details                       |
 |-----------------|------------|-------------------------------|
 | id              | integer    | not null, primary key, unique |
@@ -11,6 +12,7 @@ USERS
 
 
 COMPANY
+
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
@@ -19,6 +21,7 @@ COMPANY
 
 
 TEAM
+
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
@@ -27,6 +30,7 @@ TEAM
 
 
 TEAM MEMBERS 
+
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
@@ -36,6 +40,7 @@ TEAM MEMBERS
 
 
 PROJECTS 
+
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
 | id          | integer    | not null, primary key, unique |
@@ -47,6 +52,7 @@ PROJECTS
 
 
 TASKS 
+
 | column name    	| data type  	| details                       	|
 |----------------	|------------	|-------------------------------	|
 | id             	| integer    	| not null, primary key, unique 	|
