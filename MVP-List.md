@@ -1,4 +1,4 @@
-**1. Hosting on Heroku (10/1)** 
+1. **Hosting on Heroku (10/1)** 
 2. User Auth and Demo (10/2-10/3 - Two days)
     1. Sign in, sign up, logout (omniauth) 
     2. Demo Login
