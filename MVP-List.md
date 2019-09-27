@@ -14,7 +14,7 @@
     1. Users can break project into tasks 
     2. Users can edit tasks 
     3. Users can assign due dates-user-taskprogress-taskpriority-duedates to tasks
-6. **User Profile (10/9-10/10 - Two days) ** 
+6. **User Profile (10/9-10/10 - Two days)** 
     1. Users can view their tasks and projects on their homepage 
     2. Users can view the tasks and projects of their team mates on their homepages 
 7. **Read Me (10/10)** 
