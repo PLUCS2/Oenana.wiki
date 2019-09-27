@@ -23,5 +23,7 @@ The following routes, defined in App, will render components between NavBar and 
   * TaskIndex(filtered by project)
 * /task/:task_id
   * TaskShow
-
+* /team/:team_id
+  * TeamShow
+  * TeamMemberIndex
 
