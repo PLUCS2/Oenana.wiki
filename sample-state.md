@@ -1,4 +1,4 @@
-{
+```{
   entities: {
     projects: {
       1: {
@@ -104,4 +104,4 @@
     assignTaskForm: [“Assignee must be a team member”],
   },
   session: { currentUserId: 25 }
-}````
+}```
