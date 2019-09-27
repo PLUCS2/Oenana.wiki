@@ -6,6 +6,7 @@ USERS
 | first_name      | string     | not null, index               |
 | last_name       | string     | not null, index               |
 | email           | string     | not null, index, unique       |
+| company_id      | integer    | not null                      | 
 | password_digest | string     | not null                      |
 | session_token   | string     | not null, index, unique       |
 | timestamps      | timestamps | not null                      |
