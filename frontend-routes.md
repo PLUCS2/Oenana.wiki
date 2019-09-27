@@ -14,16 +14,25 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /users/:user_id
+* /users/:userId
   * ProfileComponent
   * TaskIndex(filtered for user)
   * ProjectIndex(filtered for user)
-* /project/:project_id
+* /project/:projectId
   * ProjectShow
   * TaskIndex(filtered by project)
-* /task/:task_id
+* /task/:taskId
   * TaskShow
-* /team/:team_id
+* /team/:teamId
   * TeamShow
   * TeamMemberIndex
-
+* /team/new
+  * TeamCreate
+* /task/new
+  * TaskCreate
+* /project/new
+  * ProjectCreate
+* /projects/:projectId/edit
+  * ProjectEdit
+* /tasks/:taskId/edit
+  * TaskEdit
