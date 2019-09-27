@@ -18,10 +18,10 @@ The following routes, defined in App, will render components between NavBar and 
   * ProfileComponent
   * TaskIndex(filtered for user)
   * ProjectIndex(filtered for user)
-*/project/:project_id
+* /project/:project_id
   * ProjectShow
   * TaskIndex(filtered by project)
-*/task/:task_id
+* /task/:task_id
   * TaskShow
 
 
