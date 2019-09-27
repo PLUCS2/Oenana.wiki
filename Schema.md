@@ -1,4 +1,4 @@
-USERS
+**USERS** 
 
 | column name     | data type  | details                       |
 |-----------------|------------|-------------------------------|
@@ -12,7 +12,7 @@ USERS
 | timestamps      | timestamps | not null                      |
 
 
-COMPANY
+**COMPANY** 
 
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
@@ -21,7 +21,7 @@ COMPANY
 | timestamps  | timestamps | not null                      |
 
 
-TEAM
+**TEAM** 
 
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
@@ -30,7 +30,7 @@ TEAM
 | timestamps  | timestamps | not null                      |
 
 
-TEAM MEMBERS 
+**TEAM MEMBERS** 
 
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
@@ -40,7 +40,7 @@ TEAM MEMBERS
 | timestamps  | timestamps | not null                      |
 
 
-PROJECTS 
+**PROJECTS**  
 
 | column name | data type  | details                       |
 |-------------|------------|-------------------------------|
@@ -52,7 +52,7 @@ PROJECTS
 | timestamps  | timestamps | not null                      |
 
 
-TASKS 
+**TASKS**  
 
 | column name    	| data type  	| details                       	|
 |----------------	|------------	|-------------------------------	|
